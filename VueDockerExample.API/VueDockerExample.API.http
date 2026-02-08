@@ -1,0 +1,6 @@
+@VueDockerExample.API_HostAddress = http://localhost:5162
+
+GET {{VueDockerExample.API_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
